@@ -8,16 +8,16 @@ Pour la création de robot de confiance. (Voir tableau comparatif)
 
 **Fonctionnalités**
 
-*Communications entre infrasctructures
-*Capture de données
-*Localisation
-*Mapping
-*Navigation
-*Diagnostique
+* Communications entre infrasctructures
+* Capture de données
+* Localisation
+* Mapping
+* Navigation
+* Diagnostique
 
 **Intégrations**
 
-[Gazebo](http://gazebosim.org/): Simulation 3D Intérieure/Extérieure
-[OpenCV](http://opencv.org/): Algorithme pour de la vision
-[PCL](http://pointclouds.org/): Traitement de l'image en 2D/3D
-[MoveIt](http://moveit.ros.org/): plannification de mouvements, manipulation, perception 3D
+* [Gazebo](http://gazebosim.org/): Simulation 3D Intérieure/Extérieure
+* [OpenCV](http://opencv.org/): Algorithme pour de la vision
+* [PCL](http://pointclouds.org/): Traitement de l'image en 2D/3D
+* [MoveIt](http://moveit.ros.org/): plannification de mouvements, manipulation, perception 3D
